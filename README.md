@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+[<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ಕ್ಷೇತ್ರ ಶಿಕ್ಷಣಾಧಿಕಾರಿಗಳ ಕಾರ್ಯಾಲಯ ಸೊರಬ</title>
 <style>*{box-sizing:border-box;font-family:Arial,sans-serif}body{margin:0;background:#eef2f7;padding:0}
@@ -152,3 +152,4 @@ function addNom(){document.getElementById('nom').insertAdjacentHTML('beforeend',
 function addPromo(){document.getElementById('promo').insertAdjacentHTML('beforeend','<div class="box"><b>Promotion / Demotion / Cadre Change</b> <button type="button" onclick="this.parentElement.remove()">Remove</button><div class="grid2"><input placeholder="Type (Promotion/Demotion/Cadre Change) & Effective Date"><input placeholder="Before: Dept, District, Group, Payscale & Basic Pay"><input placeholder="After: Dept, District, Group, New Payscale & New Basic"><input placeholder="Additional/Stagnation Inc., Personal Pay, Next Inc. Date, Order No/Date & SB Date"></div></div>')}
 addEdu();addEdu();addEdu();addExam();addFam();addNom();addPromo();
 </script></body></html>
+](https://github.com/dnkaribasappa-dev/E.SR.TEACHERS.SORAB.git)
